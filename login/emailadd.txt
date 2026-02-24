@@ -1,0 +1,6 @@
+email address of customers
+1, chiranjeevi@yahoo.com
+2, Sathish@kmail.com
+3, lahari@gmail.com
+4, ramya123@email.com
+5, likit.in@gmai.com

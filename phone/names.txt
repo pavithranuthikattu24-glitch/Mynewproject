@@ -1,0 +1,11 @@
+List of customer names
+1, Chiranjeevi
+2, Sathish
+3, lahari
+4, likhitha
+5, ramya sri
+6, arjun
+7, santhosh
+8, anil
+9, harsha
+10, Pavit
