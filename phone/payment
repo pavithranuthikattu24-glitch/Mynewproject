@@ -1,0 +1,11 @@
+payment:
+        debit card
+	credit card
+	UPI:
+	    phonepe
+	    Gpay
+	    Amazonpay
+	    paytm
+	others:
+	      pay later
+	      COD
